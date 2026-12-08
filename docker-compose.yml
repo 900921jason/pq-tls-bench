@@ -2,12 +2,14 @@ services:
   server:
     build: ./server
     networks: [bench]
+    cpus: 1          # one core, so load-test results are per-core
 
   client:
     build: ./client
     depends_on: [server]
     networks: [bench]
-    # NET_ADMIN lets bench.py add artificial latency with tc/netem (--rtt-ms)
+    # NET_ADMIN lets bench.py add artificial latency with tc/netem (--delay-ms) and lets
+    # tcpdump capture packets
     cap_add: [NET_ADMIN]
     volumes:
       - ./bench:/bench

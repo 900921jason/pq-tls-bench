@@ -1,0 +1,68 @@
+{
+  "args": {
+    "seconds": 10,
+    "clients": 6
+  },
+  "results": [
+    {
+      "cert": "ecdsa",
+      "group": "X25519",
+      "handshakes": 47210,
+      "seconds": 10,
+      "handshakes_per_s": 4721.0,
+      "server_cpu_s": 10.239909,
+      "server_cpu_util": 0.9748100894108753,
+      "server_us_per_handshake": 216.90127091717855
+    },
+    {
+      "cert": "ecdsa",
+      "group": "X25519MLKEM768",
+      "handshakes": 38245,
+      "seconds": 10,
+      "handshakes_per_s": 3824.5,
+      "server_cpu_s": 10.32568,
+      "server_cpu_util": 0.9774911579039788,
+      "server_us_per_handshake": 269.98771081187084
+    },
+    {
+      "cert": "ecdsa",
+      "group": "MLKEM768",
+      "handshakes": 49522,
+      "seconds": 10,
+      "handshakes_per_s": 4952.2,
+      "server_cpu_s": 10.135285,
+      "server_cpu_util": 0.9544618991374081,
+      "server_us_per_handshake": 204.66227131375953
+    },
+    {
+      "cert": "mldsa",
+      "group": "X25519",
+      "handshakes": 9898,
+      "seconds": 10,
+      "handshakes_per_s": 989.8,
+      "server_cpu_s": 10.282839,
+      "server_cpu_util": 0.9746972601840046,
+      "server_us_per_handshake": 1038.8804809052333
+    },
+    {
+      "cert": "mldsa",
+      "group": "X25519MLKEM768",
+      "handshakes": 9663,
+      "seconds": 10,
+      "handshakes_per_s": 966.3,
+      "server_cpu_s": 10.415134,
+      "server_cpu_util": 0.9863286882181306,
+      "server_us_per_handshake": 1077.8364897029908
+    },
+    {
+      "cert": "mldsa",
+      "group": "MLKEM768",
+      "handshakes": 10014,
+      "seconds": 10,
+      "handshakes_per_s": 1001.4,
+      "server_cpu_s": 10.310774,
+      "server_cpu_util": 0.9736220323311747,
+      "server_us_per_handshake": 1029.635909726383
+    }
+  ]
+}

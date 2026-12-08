@@ -1,0 +1,85 @@
+{
+  "args": {
+    "n": 200,
+    "warmup": 10,
+    "delay_ms": 25,
+    "certs": "ecdsa,mldsa",
+    "speed_seconds": 0
+  },
+  "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+  "results": [
+    {
+      "cert": "ecdsa",
+      "signature": "ecdsa_secp256r1_sha256",
+      "group": "X25519",
+      "bytes_read": 765,
+      "bytes_written": 321,
+      "n": 200,
+      "median_ms": 35.00600000000001,
+      "mean_ms": 35.20309,
+      "p95_ms": 38.148,
+      "stdev_ms": 1.9304661508813084
+    },
+    {
+      "cert": "ecdsa",
+      "signature": "ecdsa_secp256r1_sha256",
+      "group": "X25519MLKEM768",
+      "bytes_read": 1842,
+      "bytes_written": 1497,
+      "n": 200,
+      "median_ms": 35.6555,
+      "mean_ms": 35.95346,
+      "p95_ms": 38.425999999999995,
+      "stdev_ms": 1.496259577082148
+    },
+    {
+      "cert": "ecdsa",
+      "signature": "ecdsa_secp256r1_sha256",
+      "group": "MLKEM768",
+      "bytes_read": 1821,
+      "bytes_written": 1465,
+      "n": 200,
+      "median_ms": 35.077999999999996,
+      "mean_ms": 35.322824999999995,
+      "p95_ms": 38.205,
+      "stdev_ms": 1.549646672121451
+    },
+    {
+      "cert": "mldsa",
+      "signature": "mldsa65",
+      "group": "X25519",
+      "bytes_read": 9129,
+      "bytes_written": 321,
+      "n": 200,
+      "median_ms": 38.149,
+      "mean_ms": 38.39123,
+      "p95_ms": 43.907000000000004,
+      "stdev_ms": 2.9891542958035147
+    },
+    {
+      "cert": "mldsa",
+      "signature": "mldsa65",
+      "group": "X25519MLKEM768",
+      "bytes_read": 10205,
+      "bytes_written": 1497,
+      "n": 200,
+      "median_ms": 38.1305,
+      "mean_ms": 38.433685,
+      "p95_ms": 43.093999999999994,
+      "stdev_ms": 2.469601828581617
+    },
+    {
+      "cert": "mldsa",
+      "signature": "mldsa65",
+      "group": "MLKEM768",
+      "bytes_read": 10185,
+      "bytes_written": 1465,
+      "n": 200,
+      "median_ms": 38.4725,
+      "mean_ms": 38.56855,
+      "p95_ms": 43.603,
+      "stdev_ms": 2.692720377733885
+    }
+  ],
+  "openssl_speed": null
+}

@@ -1,0 +1,85 @@
+{
+  "args": {
+    "n": 200,
+    "warmup": 10,
+    "delay_ms": 0,
+    "certs": "ecdsa,mldsa",
+    "speed_seconds": 3
+  },
+  "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+  "results": [
+    {
+      "cert": "ecdsa",
+      "signature": "ecdsa_secp256r1_sha256",
+      "group": "X25519",
+      "bytes_read": 764,
+      "bytes_written": 321,
+      "n": 200,
+      "median_ms": 1.95,
+      "mean_ms": 1.9985050000000002,
+      "p95_ms": 2.377,
+      "stdev_ms": 0.16728346830707516
+    },
+    {
+      "cert": "ecdsa",
+      "signature": "ecdsa_secp256r1_sha256",
+      "group": "X25519MLKEM768",
+      "bytes_read": 1841,
+      "bytes_written": 1497,
+      "n": 200,
+      "median_ms": 2.1135,
+      "mean_ms": 2.130445,
+      "p95_ms": 2.241,
+      "stdev_ms": 0.06182937272573849
+    },
+    {
+      "cert": "ecdsa",
+      "signature": "ecdsa_secp256r1_sha256",
+      "group": "MLKEM768",
+      "bytes_read": 1821,
+      "bytes_written": 1465,
+      "n": 200,
+      "median_ms": 1.9604999999999997,
+      "mean_ms": 2.0098849999999997,
+      "p95_ms": 2.171,
+      "stdev_ms": 0.33018011191852953
+    },
+    {
+      "cert": "mldsa",
+      "signature": "mldsa65",
+      "group": "X25519",
+      "bytes_read": 9129,
+      "bytes_written": 321,
+      "n": 200,
+      "median_ms": 2.698,
+      "mean_ms": 2.883445,
+      "p95_ms": 3.9590000000000005,
+      "stdev_ms": 0.5635716030227821
+    },
+    {
+      "cert": "mldsa",
+      "signature": "mldsa65",
+      "group": "X25519MLKEM768",
+      "bytes_read": 10205,
+      "bytes_written": 1497,
+      "n": 200,
+      "median_ms": 2.8280000000000003,
+      "mean_ms": 2.98256,
+      "p95_ms": 3.9760000000000004,
+      "stdev_ms": 0.49651840755930304
+    },
+    {
+      "cert": "mldsa",
+      "signature": "mldsa65",
+      "group": "MLKEM768",
+      "bytes_read": 10185,
+      "bytes_written": 1465,
+      "n": 200,
+      "median_ms": 2.6985,
+      "mean_ms": 2.840865,
+      "p95_ms": 4.132,
+      "stdev_ms": 0.5460244962706693
+    }
+  ],
+  "openssl_speed": "version: 3.5.10\nbuilt on: Tue Dec  1 21:17:49 2026 UTC\noptions: bn(64,64)\ncompiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -fzero-call-used-regs=used-gpr -Wa,--noexecstack -g -O2 -Werror=implicit-function-declaration -ffile-prefix-map=/build/reproducible-path/openssl-3.5.10=. -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -mbranch-protection=standard -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_BUILDING_OPENSSL -DZLIB -DZSTD -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=2\nCPUINFO: OPENSSL_armcap=0x8fd\n                              sign    verify    sign/s verify/s\n 256 bits ecdsa (nistp256)   0.0000s   0.0001s  57831.3  18862.7\n                              op      op/s\n 253 bits ecdh (X25519)   0.0000s  27391.0\n                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s\n                 ML-KEM-768 0.000036s 0.000024s 0.000037s   27856.9   41637.1   26722.3\n                               keygen     signs    verify keygens/s    sign/s  verify/s\n                  ML-DSA-65 0.000140s 0.000761s 0.000138s    7165.7    1313.3    7271.0\nDoing 256 bits sign ecdsa ops for 3s: 171759 256 bits ECDSA sign ops in 2.97s\nDoing 256 bits verify ecdsa ops for 3s: 56588 256 bits ECDSA verify ops in 3.00s\nDoing 253 bits  ecdh ops for 3s: 82173 253-bits ECDH ops in 3.00s\nDoing ML-KEM-768 keygen ops for 3s: 83292 ML-KEM-768 KEM keygen ops in 2.99s\nDoing ML-KEM-768 encaps ops for 3s: 124495 ML-KEM-768 KEM encaps ops in 2.99s\nDoing ML-KEM-768 decaps ops for 3s: 80167 ML-KEM-768 KEM decaps ops in 3.00s\nDoing ML-DSA-65 keygen ops for 3s: 21497 ML-DSA-65 signature keygen ops in 3.00s\nDoing ML-DSA-65 signs ops for 3s: 3940 ML-DSA-65 signature sign ops in 3.00s\nDoing ML-DSA-65 verify ops for 3s: 21813 ML-DSA-65 signature verify ops in 3.00s\n"
+}
