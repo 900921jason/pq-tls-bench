@@ -1,0 +1,42 @@
+{
+  "args": {
+    "n": 200,
+    "warmup": 10,
+    "delay_ms": 0,
+    "speed_seconds": 3
+  },
+  "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+  "results": [
+    {
+      "group": "X25519",
+      "bytes_read": 766,
+      "bytes_written": 321,
+      "n": 200,
+      "median_ms": 1.8655000000000002,
+      "mean_ms": 1.880555,
+      "p95_ms": 1.98,
+      "stdev_ms": 0.05950547439027825
+    },
+    {
+      "group": "X25519MLKEM768",
+      "bytes_read": 1841,
+      "bytes_written": 1497,
+      "n": 200,
+      "median_ms": 2.039,
+      "mean_ms": 2.070745,
+      "p95_ms": 2.165,
+      "stdev_ms": 0.2265004020651584
+    },
+    {
+      "group": "MLKEM768",
+      "bytes_read": 1821,
+      "bytes_written": 1465,
+      "n": 200,
+      "median_ms": 1.875,
+      "mean_ms": 1.8843,
+      "p95_ms": 1.991,
+      "stdev_ms": 0.05580439636145465
+    }
+  ],
+  "openssl_speed": "version: 3.5.10\nbuilt on: Tue Dec  1 21:17:49 2026 UTC\noptions: bn(64,64)\ncompiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -fzero-call-used-regs=used-gpr -Wa,--noexecstack -g -O2 -Werror=implicit-function-declaration -ffile-prefix-map=/build/reproducible-path/openssl-3.5.10=. -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -mbranch-protection=standard -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_BUILDING_OPENSSL -DZLIB -DZSTD -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=2\nCPUINFO: OPENSSL_armcap=0x8fd\n                              op      op/s\n 253 bits ecdh (X25519)   0.0000s  26425.7\n                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s\n                 ML-KEM-768 0.000036s 0.000024s 0.000037s   27869.2   41699.7   26721.3\nDoing 253 bits  ecdh ops for 3s: 79277 253-bits ECDH ops in 3.00s\nDoing ML-KEM-768 keygen ops for 3s: 83329 ML-KEM-768 KEM keygen ops in 2.99s\nDoing ML-KEM-768 encaps ops for 3s: 124682 ML-KEM-768 KEM encaps ops in 2.99s\nDoing ML-KEM-768 decaps ops for 3s: 80164 ML-KEM-768 KEM decaps ops in 3.00s\n"
+}

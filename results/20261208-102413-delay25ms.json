@@ -1,0 +1,42 @@
+{
+  "args": {
+    "n": 200,
+    "warmup": 10,
+    "delay_ms": 25,
+    "speed_seconds": 0
+  },
+  "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+  "results": [
+    {
+      "group": "X25519",
+      "bytes_read": 765,
+      "bytes_written": 321,
+      "n": 200,
+      "median_ms": 33.57650000000001,
+      "mean_ms": 33.5305,
+      "p95_ms": 34.809000000000005,
+      "stdev_ms": 1.0170100180845916
+    },
+    {
+      "group": "X25519MLKEM768",
+      "bytes_read": 1843,
+      "bytes_written": 1497,
+      "n": 200,
+      "median_ms": 34.277,
+      "mean_ms": 34.009339999999995,
+      "p95_ms": 35.669999999999995,
+      "stdev_ms": 1.4414829655949812
+    },
+    {
+      "group": "MLKEM768",
+      "bytes_read": 1822,
+      "bytes_written": 1465,
+      "n": 200,
+      "median_ms": 33.684000000000005,
+      "mean_ms": 34.28903,
+      "p95_ms": 35.178000000000004,
+      "stdev_ms": 9.870709556299593
+    }
+  ],
+  "openssl_speed": null
+}

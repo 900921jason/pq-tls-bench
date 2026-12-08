@@ -1,0 +1,19 @@
+services:
+  server:
+    build: ./server
+    networks: [bench]
+
+  client:
+    build: ./client
+    depends_on: [server]
+    networks: [bench]
+    # NET_ADMIN lets bench.py add artificial latency with tc/netem (--rtt-ms)
+    cap_add: [NET_ADMIN]
+    volumes:
+      - ./bench:/bench
+      - ./results:/results
+    working_dir: /bench
+    command: ["sleep", "infinity"]
+
+networks:
+  bench: {}
